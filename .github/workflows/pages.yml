@@ -26,7 +26,6 @@ jobs:
         run: |
           mkdir -p _site
           git ls-files '*.html' | while read -r f; do mkdir -p "_site/$(dirname "$f")"; cp "$f" "_site/$f"; done
-          printf '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0; url=plan/concept-plan.html"><title>SSEVM</title><a href="plan/concept-plan.html">SSEVM Village Concept Plan</a>\n' > _site/index.html
       - uses: actions/configure-pages@v5
         with:
           enablement: true
