@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building - v01 - J07 - 01.12.26 - 5.03 PM</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f3f5f3;--card:#fff;--ink:#22302a;--mute:#5d6b63;--acc:#1f5c4d;--soft:#e3eee9;--line:#d9e0dc}
+@media(prefers-color-scheme:dark){:root{--bg:#141b18;--card:#1c2521;--ink:#e6eee9;--mute:#9db0a6;--acc:#7cc9ad;--soft:#25332d;--line:#313f38}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{max-width:1100px;margin:0 auto;padding:28px 16px 8px}
+.top .name{font-size:1.5rem;font-weight:700;line-height:1.3;margin:0 0 4px;color:var(--acc)}
+.top p{margin:0;color:var(--mute)}
+.wrap{max-width:1100px;margin:0 auto;padding:12px 16px 40px;display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.map{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;font-size:.95rem}
+.map>summary{font-weight:700;font-size:1.05rem;color:var(--acc);cursor:pointer}
+.map .btns{margin:10px 0;color:var(--mute)}
+.map button{background:none;border:0;padding:0;color:var(--acc);font:inherit;cursor:pointer;text-decoration:underline}
+.map details{border-top:1px solid var(--line);padding:6px 0}
+.map summary{cursor:pointer;font-weight:600}
+.map ul{list-style:none;margin:6px 0 4px;padding-left:14px}
+.map li{margin:4px 0}
+.map a{color:var(--acc)}
+.map .here{font-weight:700;background:var(--soft);border-radius:6px;padding:1px 6px;display:inline-block}
+.map .soon{color:var(--mute)}
+.map .item{padding:6px 0;border-top:1px solid var(--line);font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 22px;min-width:0}
+.panel header{margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 8px}
+h2{font-size:1.25rem;margin:0 0 10px;color:var(--acc)}
+h3{font-size:1.05rem;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+a{color:var(--acc)}
+.sub,.note{color:var(--mute)}
+.sub{margin:0 0 6px}
+.note{font-size:.9rem}
+p.note{background:var(--soft);border-radius:10px;padding:10px 14px}
+.panel nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel nav a{background:var(--soft);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:.9rem}
+.panel section{border-top:1px solid var(--line);padding:20px 0 4px;margin-top:20px}
+.panel section.key{border:2px solid var(--acc);border-radius:12px;padding:18px 16px}
+.panel details{border-top:1px solid var(--line);padding:10px 0}
+.panel summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);border-radius:6px;padding:1px 8px;font-size:.8rem;margin-left:6px}
+.q{margin-bottom:14px}
+footer{color:var(--mute);font-size:.85rem;text-align:center;padding:8px 16px 40px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}.map{position:static;max-height:none}}
+</style></head><body>
+<div class="top"><div class="name">SSEVM · Self-Sustainable Eco-Village Model</div>
+<p>Off-grid community villages built on faith, health and learning — Madinah, Brunei, Aceh and more.</p></div>
+<div class="wrap">
+<details id="map" class="map" open><summary>The Map</summary>
+<div class="btns"><button type="button" data-all="open">open all</button> | <button type="button" data-all="close">close all</button></div>
+<details class="f"><summary>1. Plan</summary><ul><li><a href="../plan/concept-plan.html">1.1 Village Concept Plan</a></li></ul></details>
+<div class="item soon">2. Village (homes, masjid, madrasah, clinic, hall, food, governance, money) (coming soon)</div>
+<details class="f" open><summary>3. Off-grid living</summary><ul><li><a href="farming.html">3.1 Farming</a></li><li><span class="here" aria-current="page">3.2 Building</span></li><li><a href="drinking-water.html">3.3 Drinking Water</a></li><li><a href="natural-pest-control.html">3.4 Natural Pest Control</a></li></ul></details>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">4. Health</a></div>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">5. Education</a></div>
+<div class="item soon">6. Locations (coming soon)</div>
+</details>
+<main class="panel">
+<header>
+<h1>Building</h1>
+<p class="sub">Off-grid guide · J07 · version 01 · 01.12.26 - 5.03 PM</p>
+<p class="sub">Bismillah. A planning page only: no money is spent and nothing is bought.</p>
+<p class="note">Figures on this page are rough planning ranges, not engineering advice. A qualified designer checks every figure before anything is built.</p>
+</header>
+
+<section id="principles"><h2>1. Principles</h2>
+<ul><li>Low cost.</li><li>Local materials.</li><li>Suited to a hot, wet climate.</li><li>Simple enough for the village to build and repair.</li></ul>
+<p class="note">This page is written mainly for a hot, wet climate (such as Aceh and Brunei). Other climates differ.</p></section>
+
+<section id="climate"><h2>2. Hot, wet climate design</h2>
+<ul><li>Raised floors.</li><li>Cross-ventilation.</li><li>Wide roof overhangs.</li><li>Light-coloured roofs.</li><li>Insect screens on windows and doors.</li><li>Shade trees on the west side.</li></ul></section>
+
+<section id="safety" class="key"><h2>3. Safety</h2>
+<p>Aceh is an earthquake and tsunami area. Build light and well braced, and keep away from flood and coastal danger zones. A qualified engineer must check every design.</p></section>
+
+<section id="options"><h2>4. Building options</h2>
+<table><tr><th>Option</th><th>Good for</th><th>Watch out for</th></tr>
+<tr><td>Container or prefab house (2–3 bedrooms)</td><td>Fast to set up, light, easy to move</td><td>Heat inside, rust, transport cost</td></tr>
+<tr><td>Timber and bamboo</td><td>Local, cheap, light, good in earthquakes</td><td>Termites, rot, needs treating and upkeep</td></tr>
+<tr><td>Compressed earth blocks</td><td>Cool inside, made on site from local soil</td><td>Heavy; needs good bracing and a dry, raised base</td></tr>
+<tr><td>Light steel frame</td><td>Strong, light, quick to build</td><td>Needs skilled work; rust in damp air</td></tr></table></section>
+
+<section id="house"><h2>5. Each house</h2>
+<ul><li>A 24 V solar system.</li><li>The roof doubles as the rainwater catchment (see <a href="drinking-water.html">Drinking Water</a>).</li><li>Space for a small garden.</li></ul></section>
+
+<section id="islam"><h2>6. Islamic home design</h2>
+<ul><li><strong>Privacy:</strong> windows and doors should not look straight into neighbours' homes. Include a separate guest sitting area (<em>majlis</em>).</li>
+<li><strong>Toilets:</strong> placed so that a person using them neither faces nor turns their back to the Qibla.</li>
+<li><strong>Masjid:</strong> at the centre of the village, within walking distance of every home.</li></ul></section>
+
+<section id="permits"><h2>7. Permits</h2>
+<p>Follow local building approval rules, and have a qualified designer sign off the plans.</p></section>
+
+<p class="note" style="text-align:center">SSEVM · Off-grid guide · <a href="README.md">Back to off-grid</a></p>
+</main>
+</div>
+<footer>SSEVM · github.com/SSEVM/SSEVM</footer>
+<script>(function(){var m=document.getElementById('map');if(m&&window.matchMedia('(max-width:800px)').matches){m.removeAttribute('open')}
+document.querySelectorAll('[data-all]').forEach(function(b){b.onclick=function(){var o=b.getAttribute('data-all')==='open';document.querySelectorAll('#map details.f').forEach(function(d){d.open=o})}})})();</script>
+</body></html>
