@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hejaz Village for 500 Families - v01 - J10 - 03.12.26 - 11.30 PM</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f3f5f3;--card:#fff;--ink:#22302a;--mute:#5d6b63;--acc:#1f5c4d;--soft:#e3eee9;--line:#d9e0dc}
+@media(prefers-color-scheme:dark){:root{--bg:#141b18;--card:#1c2521;--ink:#e6eee9;--mute:#9db0a6;--acc:#7cc9ad;--soft:#25332d;--line:#313f38}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{max-width:1100px;margin:0 auto;padding:28px 16px 8px}
+.top .name{font-size:1.5rem;font-weight:700;line-height:1.3;margin:0 0 4px;color:var(--acc)}
+.top p{margin:0;color:var(--mute)}
+.wrap{max-width:1100px;margin:0 auto;padding:12px 16px 40px;display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.map{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;font-size:.95rem}
+.map>summary{font-weight:700;font-size:1.05rem;color:var(--acc);cursor:pointer}
+.map .btns{margin:10px 0;color:var(--mute)}
+.map button{background:none;border:0;padding:0;color:var(--acc);font:inherit;cursor:pointer;text-decoration:underline}
+.map details{border-top:1px solid var(--line);padding:6px 0}
+.map summary{cursor:pointer;font-weight:600}
+.map ul{list-style:none;margin:6px 0 4px;padding-left:14px}
+.map li{margin:4px 0}
+.map a{color:var(--acc)}
+.map .here{font-weight:700;background:var(--soft);border-radius:6px;padding:1px 6px;display:inline-block}
+.map .soon{color:var(--mute)}
+.map .item{padding:6px 0;border-top:1px solid var(--line);font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 22px;min-width:0}
+.panel header{margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 8px}
+h2{font-size:1.25rem;margin:0 0 10px;color:var(--acc)}
+h3{font-size:1.05rem;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+a{color:var(--acc)}
+.sub,.note{color:var(--mute)}
+.sub{margin:0 0 6px}
+.note{font-size:.9rem}
+p.note{background:var(--soft);border-radius:10px;padding:10px 14px}
+.panel nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel nav a{background:var(--soft);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:.9rem}
+.panel section{border-top:1px solid var(--line);padding:20px 0 4px;margin-top:20px}
+.panel section.key{border:2px solid var(--acc);border-radius:12px;padding:18px 16px}
+.panel details{border-top:1px solid var(--line);padding:10px 0}
+.panel summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);border-radius:6px;padding:1px 8px;font-size:.8rem;margin-left:6px}
+.q{margin-bottom:14px}
+footer{color:var(--mute);font-size:.85rem;text-align:center;padding:8px 16px 40px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}.map{position:static;max-height:none}}
+figure{margin:14px 0}figcaption{color:var(--mute);font-size:.9rem;margin-top:6px}.plan{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:12px 0}.plan div{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:.88rem}.plan .c{background:var(--card);border:2px dashed var(--acc);grid-column:span 2}.plan .w2{grid-column:span 2}.plan .w3{grid-column:span 3}.plan .w6{grid-column:span 6}.plan .lab{grid-column:span 6;font-weight:700;color:var(--acc);background:none;border:0;padding:4px 0 0}@media(max-width:560px){.plan{grid-template-columns:1fr}.plan div,.plan .c,.plan .w2,.plan .w3,.plan .w6,.plan .lab{grid-column:auto}}.tick{list-style:none;padding-left:0}svg.dia{width:100%;height:auto;display:block}svg.dia .c1{fill:var(--soft);stroke:var(--acc);stroke-width:2}svg.dia .c2{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 4}svg.dia .c3{fill:var(--card);stroke:var(--acc);stroke-width:2}svg.dia text{fill:var(--ink);font:13px system-ui,sans-serif;text-anchor:middle}svg.dia .m{fill:var(--mute);font-size:12px}.tick li{margin-bottom:8px}</style></head><body>
+<div class="top"><div class="name">SSEVM · Self-Sustainable Eco-Village Model</div>
+<div class="wrap">
+<details id="map" class="map" open><summary>The Map</summary>
+<div class="btns"><button type="button" data-all="open">open all</button> | <button type="button" data-all="close">close all</button></div>
+<details class="f"><summary>1. Plan</summary><ul><li><a href="../../plan/concept-plan.html">1.1 Village Concept Plan</a></li><li><a href="../../plan/holistic-living-plan.html">1.2 Holistic Living Plan</a></li><li><a href="../../plan/nutrition-chart.html">1.3 Family Nutrition Chart</a></li></ul></details>
+<div class="item soon">2. Village (homes, masjid, madrasah, clinic, hall, food, governance, money) (coming soon)</div>
+<details class="f"><summary>3. Off-grid living</summary><ul><li><a href="../../offgrid/farming.html">3.1 Farming</a></li><li><a href="../../offgrid/building.html">3.2 Building</a></li><li><a href="../../offgrid/drinking-water.html">3.3 Drinking Water</a></li><li><a href="../../offgrid/natural-pest-control.html">3.4 Natural Pest Control</a></li></ul></details>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">4. Health</a></div>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">5. Education</a></div>
+<details class="f" open><summary>6. Locations</summary><ul><li><a href="underground-village-plan.html">6.1 Hejaz Underground Village Plan</a></li><li><a href="design-and-build.html">6.2 Hejaz Design and Build</a></li><li><span class="here" aria-current="page">6.3 Hejaz Village for 500 Families</span></li><li><a href="plan-500-families.html">6.3 Hejaz Village for 500 Families</a></li></ul></details>
+</details>
+<main class="panel">
+<header>
+<h1>Hejaz Village for 500 Families</h1>
+<p class="sub">Locations · J10 · version 01 · 03.12.26 - 11.30 PM</p>
+<p class="sub">Bismillah. A planning page only: no money is spent and nothing is bought.</p>
+<p class="note">All sizes and money here are <b>rough planning ranges</b>. A <b>qualified designer</b> and local engineer check them before anything is built.</p>
+</header>
+<section id="s1"><h2>1. The aim</h2><p>500 families (about 2,500 to 3,000 people), each with a 120 m² earth-sheltered home, at the lowest cost that is still safe and passes the building code.</p><p>Rural Hejaz, about 100 km from the Haramain, on high ground away from wadi beds (see <a href="underground-village-plan.html">6.1</a> and <a href="design-and-build.html">6.2</a>).</p></section>
+
+<section id="s2"><h2>2. Seven ways we keep the cost low</h2><table><tr><th>Way</th><th>What it saves</th></tr>
+<tr><td>Pressed earth blocks made on site (about 93% local soil, 7% cement), walls and Nubian vault roofs</td><td>About 45% less wall and roof material than poured concrete, almost no steel or formwork</td></tr>
+<tr><td>One design built 500 times, with shared walls: homes in rows and groups of 5 share side walls</td><td>About 10 to 15% less wall</td></tr>
+<tr><td>Core-and-shell handover: we build the strong, dry, safe home (walls, roof, waterproofing, floor, one bathroom, kitchenette, doors, windows, wiring, pipes); families finish the inside walls, cupboards and tiles themselves</td><td>About 15 to 20% less</td></tr>
+<tr><td>Grow in two steps if needed: a 60 m² first vault now, the second 60 m² vault later through a knock-out end wall</td><td>Lowest cost to start</td></tr>
+<tr><td>Bulk buying by the container: waterproofing sheets, doors, windows, solar panels and batteries bought direct from the factory for all 500</td><td>Factory prices, fewer middlemen</td></tr>
+<tr><td>Shared village solar and water, not 500 small systems</td><td>Village solar costs about a quarter of 500 home kits</td></tr>
+<tr><td>Cooling without machines: sunken courtyards, earth cover, and wind-catcher towers (malqaf) in place of mechanical fresh-air units; a ceiling fan per room</td><td>No fresh-air machines to buy, run or mend</td></tr>
+<tr><td>Village work: members trained to press blocks and lay vaults, paid or credited in work hours</td><td>Less paid outside labour; skills stay in the village</td></tr></table></section>
+
+<section id="s3"><h2>3. Cost of one 120 m² home</h2><table><tr><th>Part</th><th>Rough cost per family</th></tr>
+<tr><td>Earthworks and flood ditches</td><td>A$3,300 to A$3,900</td></tr>
+<tr><td>Earth-block walls and vault roof, earth cover</td><td>A$16,500 to A$19,500</td></tr>
+<tr><td>Waterproofing and courtyard drains</td><td>A$5,400 to A$6,300</td></tr>
+<tr><td>Floor, 1 bathroom, kitchenette, doors, windows, wiring, pipes</td><td>A$9,800 to A$12,000</td></tr>
+<tr><td>Share of village solar and water plant</td><td>A$4,500 to A$5,400</td></tr>
+<tr><td>Engineering, permits and spare money</td><td>A$2,200 to A$3,000</td></tr>
+<tr><td><b>Total, core-and-shell</b></td><td><b>about A$42,000 to A$50,000</b></td></tr></table><h3>Three options</h3><table><tr><th>Option</th><th>Per family</th></tr>
+<tr><td>A. Core-and-shell 120 m² (families finish inside)</td><td>A$42,000 to A$50,000 (lowest for the full size)</td></tr>
+<tr><td>B. Finished by us (inside walls, cupboards, tiles, a second bathroom)</td><td>A$57,000 to A$70,000</td></tr>
+<tr><td>C. Two steps: 60 m² first vault now, second 60 m² vault later</td><td>A$27,000 to A$32,000 now, A$15,000 to A$19,000 later (lowest to start)</td></tr></table></section>
+
+<section id="s4"><h2>4. The whole village</h2><table><tr><th>Part</th><th>Whole village</th><th>Per family</th></tr>
+<tr><td>500 homes, core-and-shell</td><td>A$21M to A$25M</td><td>A$42,000 to A$50,000</td></tr>
+<tr><td>Shared buildings (section 5)</td><td>A$4.6M to A$6.3M</td><td>A$9,100 to A$12,500</td></tr>
+<tr><td>Site works (ring road, paths, flood channel and ponds, fire-hydrant pipes, fencing, rubbish area)</td><td>A$2.0M to A$3.0M</td><td>A$4,000 to A$6,000</td></tr>
+<tr><td><b>Total, not land</b></td><td><b>about A$27.5M to A$34.5M</b></td><td><b>A$55,000 to A$69,000</b></td></tr></table><p style="margin-top:12px">If every home is finished by us (option B): about A$35M to A$44M, A$70,000 to A$88,000 per family.</p><p class="note">Land is not in these figures. Its price depends on the place chosen.</p></section>
+
+<section id="s5"><h2>5. Shared buildings</h2><p>All half-sunk with earth-block vaults.</p><table><tr><th>Building</th><th>Size</th><th>Note</th></tr>
+<tr><td>Jame masjid</td><td>1,200 m²</td><td>In the centre</td></tr>
+<tr><td>2 musallas</td><td>150 m² each</td><td>So every home is within a short walk of a masjid</td></tr>
+<tr><td>Madrasah and learning centre</td><td>2,000 m²</td><td>Lessons link to <a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">MSA</a></td></tr>
+<tr><td>Clinic</td><td>300 m²</td><td>Health plan links to the <a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">MSA Health app</a></td></tr>
+<tr><td>Hall and community kitchen</td><td>600 m²</td><td></td></tr>
+<tr><td>Cold store</td><td>400 m²</td><td>Dug 3.5 m deep (about 18 to 20 °C)</td></tr>
+<tr><td>Market</td><td>500 m²</td><td></td></tr>
+<tr><td>Workshops and block-yard shed</td><td>400 m²</td><td></td></tr></table><p style="margin-top:12px">About 5,700 m² at about A$800 to A$1,100 per m².</p></section>
+
+<section id="s6"><h2>6. Village services</h2><table><tr><th>Service</th><th>Size</th></tr>
+<tr><td>Solar</td><td>2.5 to 3 MW with 6 to 8 MWh of batteries, on carports and walkway roofs and a small solar field</td></tr>
+<tr><td>Water</td><td>About 300 m³ a day (about 100 litres a person) from a well with a solar desalination unit or tanker deliveries, stored in 2,000 m³ of underground tanks</td></tr>
+<tr><td>Used water</td><td>Cleaned (packaged plant and reed beds, about 250 m³ a day) to water 10 to 20 hectares of date palms, orchard and fodder</td></tr>
+<tr><td>Flood channel</td><td>1.5 m deep around the village, with ponds</td></tr>
+<tr><td>Block presses</td><td>4 to 6 presses making the blocks for all 500 homes in about 2 years</td></tr></table></section>
+
+<section id="s7"><h2>7. Land</h2><table><tr><th>Choice</th><th>What it needs</th><th>In all</th></tr>
+<tr><td>Compact village</td><td>Homes and courtyards about 17 to 18 ha (about 350 m² per family with paths); village centre 5 ha; roads, flood works and solar field about 10 ha; shared farm and orchard 20 to 30 ha</td><td>About 50 to 60 ha (125 to 150 acres)</td></tr>
+<tr><td>One acre per family (as in our <a href="../../plan/holistic-living-plan.html">Holistic Living Plan</a>)</td><td>About 200 ha for families plus 10 to 20 ha for the centre and services</td><td>About 210 to 220 ha</td></tr></table><p class="note" style="margin-top:12px">Which one is still the owner's choice (SSEVM J02, D2).</p></section>
+
+<section id="s8"><h2>8. Layout</h2><ul><li>10 neighbourhoods of 50 families in a ring around the village centre.</li><li>Each neighbourhood is 10 groups of 5 homes around shared sunken green courtyards (like the 20-home picture on <a href="design-and-build.html#v20">6.2</a>).</li><li>Cars stay on the outer ring road under solar roofs; paths inside are car-free.</li><li>Jame masjid, madrasah, clinic and market in the centre.</li><li>The 2 musallas on opposite sides of the ring.</li><li>Farm and orchard outside the ring, downhill, watered with the cleaned water.</li></ul><figure><svg class="dia" viewBox="0 0 400 400" role="img" aria-label="Ten neighbourhoods in a ring around the village centre, an outer ring road, and the farm and orchard outside the ring">
+<circle class="c2" cx="200" cy="190" r="178"/>
+<text class="m" x="200" y="22">Outer ring road, cars under solar roofs</text>
+<circle class="c1" cx="200" cy="190" r="48"/>
+<text x="200" y="176">Village centre</text><text class="m" x="200" y="193">Jame masjid</text><text class="m" x="200" y="208">madrasah, clinic, market</text>
+<circle class="c3" cx="200" cy="78" r="26"/><text x="200" y="76">N1</text><text class="m" x="200" y="90">50 homes</text>
+<circle class="c3" cx="266" cy="99" r="26"/><text x="266" y="97">N2</text><text class="m" x="266" y="111">50 homes</text>
+<circle class="c3" cx="307" cy="155" r="26"/><text x="307" y="153">N3</text><text class="m" x="307" y="167">50 homes</text>
+<circle class="c3" cx="307" cy="225" r="26"/><text x="307" y="223">N4</text><text class="m" x="307" y="237">50 homes</text>
+<circle class="c3" cx="266" cy="281" r="26"/><text x="266" y="279">N5</text><text class="m" x="266" y="293">50 homes</text>
+<circle class="c3" cx="200" cy="302" r="26"/><text x="200" y="300">N6</text><text class="m" x="200" y="314">50 homes</text>
+<circle class="c3" cx="134" cy="281" r="26"/><text x="134" y="279">N7</text><text class="m" x="134" y="293">50 homes</text>
+<circle class="c3" cx="93" cy="225" r="26"/><text x="93" y="223">N8</text><text class="m" x="93" y="237">50 homes</text>
+<circle class="c3" cx="93" cy="155" r="26"/><text x="93" y="153">N9</text><text class="m" x="93" y="167">50 homes</text>
+<circle class="c3" cx="134" cy="99" r="26"/><text x="134" y="97">N10</text><text class="m" x="134" y="111">50 homes</text>
+<text class="m" x="200" y="116">&#9679; Musalla 1 (north side)</text>
+<text class="m" x="200" y="274">&#9679; Musalla 2 (south side)</text>
+<rect class="c1" x="40" y="368" width="320" height="28" rx="8"/>
+<text x="200" y="386">Farm and orchard, downhill, cleaned water</text>
+</svg><figcaption>Idea sketch, not to scale</figcaption></figure></section>
+
+<section id="s9"><h2>9. Building in phases</h2><table><tr><th>Phase</th><th>When</th><th>What</th><th>Rough cost</th></tr>
+<tr><td>Phase 0</td><td>Months 0 to 6</td><td>Land, soil tests, drawings, township approval, block yard, first water and solar</td><td>About A$3M to A$4M</td></tr>
+<tr><td>Phase 1</td><td>Months 6 to 18</td><td>100 homes, masjid, clinic, madrasah first part</td><td>About A$7M to A$8.5M</td></tr>
+<tr><td>Phase 2</td><td>Months 18 to 30</td><td>200 homes, market, cold store, hall</td><td>About A$11M to A$13.5M</td></tr>
+<tr><td>Phase 3</td><td>Months 30 to 42</td><td>Last 200 homes, rest of the madrasah</td><td>About A$7M to A$9M</td></tr></table><p style="margin-top:12px">The phases add up to the whole-village total (within rounding). Each phase starts only when its money is in hand.</p></section>
+
+<section id="s10"><h2>10. How it links to our Holistic Living Plan</h2><p>The <a href="../../plan/holistic-living-plan.html">Holistic Living Plan</a> budgets A$20,000 for the house within a A$50,000 package. A 120 m² home here is about A$42,000 to A$50,000 even at 500 homes. So the choices are:</p><ul><li>the two-step home (A$27,000 to A$32,000 first),</li><li>a bigger package, or</li><li>more family work.</li></ul></section>
+
+<section id="s11"><h2>11. Things to check</h2><ul class="tick"><li>☐ 500 families is a planned township: approval from the municipality (Amanah), the housing ministry, Civil Defence and the water ministry, with roads, fire hydrants and rubbish collection.</li><li>☐ Who may own or lease land there (rules for non-Saudis around the two Holy cities are strict).</li><li>☐ Soil and water tests before buying.</li><li>☐ Real quotes for blocks, cement, membranes and solar.</li><li>☐ Islamic forms first: the village's own organisation or waqf holds the land; families get an ijarah lease and an istisna' build contract, fixed price, no interest.</li><li>☐ Local permits are used because the build needs them.</li></ul></section>
+
+<section id="s12"><h2>12. Source</h2><p class="note">Worked out by the SSEVM Architect, 3 Dec 2026, by scaling the figures in the owner's Gemini discussion (20, 50 and 250 families) up to 500 families. Not a quote. Rough rates: 1 SAR about A$0.40, 1 US$ about A$1.50.</p><p class="note">All sizes and money here are <b>rough planning ranges</b>. A <b>qualified designer</b> and local engineer check them before anything is built.</p><p>Links: <a href="underground-village-plan.html">6.1 Hejaz Underground Village Plan</a> · <a href="design-and-build.html">6.2 Hejaz Design and Build</a> · <a href="../../index.html">Home</a></p></section>
+<p class="note" style="text-align:center">SSEVM · Locations · <a href="../../index.html">Back to the SSEVM home page</a></p>
+</main>
+</div>
+<footer>SSEVM · github.com/SSEVM/SSEVM</footer>
+<script>(function(){var m=document.getElementById('map');if(m&&window.matchMedia('(max-width:800px)').matches){m.removeAttribute('open')}
+document.querySelectorAll('[data-all]').forEach(function(b){b.onclick=function(){var o=b.getAttribute('data-all')==='open';document.querySelectorAll('#map details.f').forEach(function(d){d.open=o})}})})();</script>
+</body></html>
