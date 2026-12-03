@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hejaz Underground Village Plan - v01 - J09 - 03.12.26 - 7.33 PM</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f3f5f3;--card:#fff;--ink:#22302a;--mute:#5d6b63;--acc:#1f5c4d;--soft:#e3eee9;--line:#d9e0dc}
+@media(prefers-color-scheme:dark){:root{--bg:#141b18;--card:#1c2521;--ink:#e6eee9;--mute:#9db0a6;--acc:#7cc9ad;--soft:#25332d;--line:#313f38}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{max-width:1100px;margin:0 auto;padding:28px 16px 8px}
+.top .name{font-size:1.5rem;font-weight:700;line-height:1.3;margin:0 0 4px;color:var(--acc)}
+.top p{margin:0;color:var(--mute)}
+.wrap{max-width:1100px;margin:0 auto;padding:12px 16px 40px;display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.map{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;font-size:.95rem}
+.map>summary{font-weight:700;font-size:1.05rem;color:var(--acc);cursor:pointer}
+.map .btns{margin:10px 0;color:var(--mute)}
+.map button{background:none;border:0;padding:0;color:var(--acc);font:inherit;cursor:pointer;text-decoration:underline}
+.map details{border-top:1px solid var(--line);padding:6px 0}
+.map summary{cursor:pointer;font-weight:600}
+.map ul{list-style:none;margin:6px 0 4px;padding-left:14px}
+.map li{margin:4px 0}
+.map a{color:var(--acc)}
+.map .here{font-weight:700;background:var(--soft);border-radius:6px;padding:1px 6px;display:inline-block}
+.map .soon{color:var(--mute)}
+.map .item{padding:6px 0;border-top:1px solid var(--line);font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 22px;min-width:0}
+.panel header{margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 8px}
+h2{font-size:1.25rem;margin:0 0 10px;color:var(--acc)}
+h3{font-size:1.05rem;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+a{color:var(--acc)}
+.sub,.note{color:var(--mute)}
+.sub{margin:0 0 6px}
+.note{font-size:.9rem}
+p.note{background:var(--soft);border-radius:10px;padding:10px 14px}
+.panel nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel nav a{background:var(--soft);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:.9rem}
+.panel section{border-top:1px solid var(--line);padding:20px 0 4px;margin-top:20px}
+.panel section.key{border:2px solid var(--acc);border-radius:12px;padding:18px 16px}
+.panel details{border-top:1px solid var(--line);padding:10px 0}
+.panel summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);border-radius:6px;padding:1px 8px;font-size:.8rem;margin-left:6px}
+.q{margin-bottom:14px}
+footer{color:var(--mute);font-size:.85rem;text-align:center;padding:8px 16px 40px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}.map{position:static;max-height:none}}
+figure{margin:14px 0}figcaption{color:var(--mute);font-size:.9rem;margin-top:6px}.plan{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:12px 0}.plan div{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:.88rem}.plan .c{background:var(--card);border:2px dashed var(--acc);grid-column:span 3}.plan .w2{grid-column:span 2}.plan .w3{grid-column:span 3}.plan .w6{grid-column:span 6}.plan .lab{grid-column:span 6;font-weight:700;color:var(--acc);background:none;border:0;padding:4px 0 0}@media(max-width:560px){.plan{grid-template-columns:1fr}.plan div,.plan .c,.plan .w2,.plan .w3,.plan .w6,.plan .lab{grid-column:auto}}.tick{list-style:none;padding-left:0}</style></head><body>
+<div class="top"><div class="name">SSEVM · Self-Sustainable Eco-Village Model</div>
+<div class="wrap">
+<details id="map" class="map" open><summary>The Map</summary>
+<div class="btns"><button type="button" data-all="open">open all</button> | <button type="button" data-all="close">close all</button></div>
+<details class="f"><summary>1. Plan</summary><ul><li><a href="../../plan/concept-plan.html">1.1 Village Concept Plan</a></li><li><a href="../../plan/holistic-living-plan.html">1.2 Holistic Living Plan</a></li><li><a href="../../plan/nutrition-chart.html">1.3 Family Nutrition Chart</a></li></ul></details>
+<div class="item soon">2. Village (homes, masjid, madrasah, clinic, hall, food, governance, money) (coming soon)</div>
+<details class="f"><summary>3. Off-grid living</summary><ul><li><a href="../../offgrid/farming.html">3.1 Farming</a></li><li><a href="../../offgrid/building.html">3.2 Building</a></li><li><a href="../../offgrid/drinking-water.html">3.3 Drinking Water</a></li><li><a href="../../offgrid/natural-pest-control.html">3.4 Natural Pest Control</a></li></ul></details>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">4. Health</a></div>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">5. Education</a></div>
+<details class="f" open><summary>6. Locations</summary><ul><li><span class="here" aria-current="page">6.1 Hejaz Underground Village Plan</span></li><li><a href="design-and-build.html">6.2 Hejaz Design and Build</a></li></ul></details>
+</details>
+<main class="panel">
+<header>
+<h1>Hejaz Underground Village Plan</h1>
+<p class="sub">Locations · J09 · version 01 · 03.12.26 - 7.33 PM</p>
+<p class="sub">Bismillah. A planning page only: no money is spent and nothing is bought.</p>
+<p class="note">All sizes and money here are <b>rough planning ranges</b>. A <b>qualified designer</b> and local engineer check them before anything is built.</p>
+</header>
+<section id="idea"><h2>1. The idea</h2><p>Homes dug partly into the ground with earth on the roof stay cool. A few metres down, the ground stays about 20 to 25 °C all year, while summer air in the Hejaz goes over 45 °C. Earth-sheltered homes need about 60 to 70% less cooling.</p></section>
+
+<section id="who"><h2>2. Who already lives like this</h2><table><tr><th>Place</th><th>How it is built</th><th>What to learn</th></tr>
+<tr><td>Coober Pedy, South Australia</td><td>Homes cut into soft sandstone hills. About half the town lives underground.</td><td>Hill digging works where the rock is soft.</td></tr>
+<tr><td>Matmata, Tunisia</td><td>Rooms dug around a deep open courtyard in soft clay.</td><td>The open sunken courtyard plan.</td></tr>
+<tr><td>Kandovan, Iran and Cappadocia, Türkiye</td><td>Rooms carved in soft volcanic rock.</td><td>Rock homes last for centuries when the rock is soft.</td></tr>
+<tr><td>Loess Plateau, China</td><td>Yaodong: courtyard pits with rooms around them.</td><td>A courtyard pit gives light and air.</td></tr>
+<tr><td>Guadix, Spain</td><td>Over 2,000 cave homes.</td><td>Cave homes can be modern and comfortable.</td></tr></table></section>
+
+<section id="can" class="key"><h2>3. Can we do it in the Hejaz?</h2><p>Not the Tunisian "dig only" way. Near Makkah the ground is hard granite, near Madinah it is hard basalt lava fields, and the valleys are loose sand and gravel that falls in. Sudden flash floods fill any pit.</p><p>So the safe way is <b>shallow and earth-sheltered</b>:</p><ul><li>Dig only 2 to 2.5 m.</li><li>Build a strong concrete or earth-block shell and waterproof it.</li><li>Pile the dug earth back over the roof (0.8 to 1 m) and walls.</li><li>Keep the Matmata plan: rooms around an open sunken courtyard.</li><li>Build about 100 km away from the Haramain, away from the city zoning, and never in a wadi bed.</li></ul></section>
+
+<section id="places"><h2>4. Places to look at</h2><table><tr><th>Place</th><th>Where</th><th>Notes</th></tr>
+<tr><td>Badr</td><td>~150 km SW of Madinah</td><td>Deep sandy soil, easy digging, needs flood ditches; concrete plants in town</td></tr>
+<tr><td>Al Henakiyah</td><td>~110 km E of Madinah</td><td>High (870 to 950 m), drier air and cooler nights, best for passive cooling; keep off the basalt</td></tr>
+<tr><td>Khulais</td><td>~90 to 110 km N of Makkah</td><td>Farm plain, easy digging, high flood risk, salty wells</td></tr>
+<tr><td>Al Jumum</td><td>~30 to 45 km NW of Makkah, Wadi Fatimah</td><td>Closest, easiest building supplies, land costs more</td></tr></table><p style="margin-top:10px">Gemini's top pick for cool nights and lower land cost: Al Henakiyah or the upper foothills near Badr.</p></section>
+
+<section id="costs"><h2>5. Rough costs in A$</h2><h3>One courtyard home (180 m²)</h3><table><tr><th>Item</th><th>Rough cost</th></tr>
+<tr><td>Build (not land)</td><td>A$215,000 to A$305,000</td></tr>
+<tr><td>Own solar, 10 to 12 kW</td><td>A$14,000 to A$22,000</td></tr>
+<tr><td>Water tank</td><td>A$6,000 to A$12,000</td></tr>
+<tr><td><b>Total with solar and tank</b></td><td><b>about A$235,000 to A$340,000</b></td></tr></table>
+<h3>20 homes (110 m² each)</h3><table><tr><th>Way</th><th>Per home</th><th>Whole 20</th></tr>
+<tr><td>Precast concrete arches</td><td>A$107,000 to A$139,000</td><td>A$2.1M to A$2.8M</td></tr>
+<tr><td>Earth-block or earthbag vaults</td><td>A$88,000 to A$119,000</td><td>A$1.75M to A$2.4M</td></tr></table>
+<h3>50 families</h3><p>120 m² homes, plus 600 m² for masjid, madrasah and cold store, plus shared solar and water.</p><table><tr><th>Item</th><th>Rough cost</th></tr>
+<tr><td>Per family</td><td>A$86,000 to A$130,000</td></tr>
+<tr><td>Whole village</td><td>A$4.3M to A$6.5M</td></tr></table>
+<h3>More families, lower cost</h3><table><tr><th>Families</th><th>Full 120 m² home</th><th>Small 60 m² starter home</th></tr>
+<tr><td>20</td><td>A$88,000 to A$119,000</td><td>A$51,000 to A$65,000</td></tr>
+<tr><td>50</td><td>A$86,000 to A$111,000</td><td>A$43,000 to A$53,000</td></tr>
+<tr><td>100</td><td>A$74,000 to A$92,000</td><td>A$35,000 to A$42,000</td></tr>
+<tr><td>250 or more</td><td>A$65,000 to A$78,000</td><td>A$28,000 to A$34,000</td></tr></table>
+<h3>About A$30,000 per family</h3><p>This is reachable only with <b>all three together</b>: 250 or more families; a 60 m² starter home that can grow later (a knock-out end wall for a second room); and earth blocks pressed on site (about 93% local soil, 7% cement) with shared solar and water.</p><table><tr><th>Per family</th><th>Rough cost</th></tr>
+<tr><td>Earthworks and flood ditches</td><td>A$2,100</td></tr>
+<tr><td>Earth-block vault shell and earth cover</td><td>A$10,200</td></tr>
+<tr><td>Waterproofing and courtyard drains</td><td>A$3,300</td></tr>
+<tr><td>Floor, bathroom, kitchenette, door, window, lights</td><td>A$6,900</td></tr>
+<tr><td>Share of village solar and water plant</td><td>A$5,100</td></tr>
+<tr><td>Engineering, permits and spare money</td><td>A$2,400</td></tr></table><p style="margin-top:10px">Whole 250-family project: about A$7.5M (not land).</p>
+<h3>For comparison, Australia</h3><table><tr><th>Item</th><th>Rough cost</th></tr>
+<tr><td>Existing Coober Pedy dugout</td><td>A$140,000 to A$220,000</td></tr>
+<tr><td>New dugout in Coober Pedy</td><td>A$1,200 to A$2,000 per m²</td></tr>
+<tr><td>Concrete earth-sheltered home elsewhere in Australia</td><td>A$4,000 to A$5,500 per m²</td></tr></table>
+<p class="note" style="margin-top:12px">Money was worked out from Saudi riyals and US dollars at rough rates (1 SAR about A$0.40, 1 US$ about A$1.50). Check the day's rate and get real local quotes.</p></section>
+
+<section id="holistic"><h2>6. How it links to our Holistic Living Plan</h2><p>Our plan (page 1.2) budgets A$20,000 for a house. In the Hejaz an earth-sheltered starter home is about A$28,000 to A$34,000 even at 250 families. So the house part needs more money, a smaller first home, or families doing the inside work themselves.</p><p>See the <a href="../../plan/holistic-living-plan.html">Holistic Living Plan</a>.</p></section>
+
+<section id="steps"><h2>7. Steps (6 to 9 months for the first homes)</h2><table><tr><th>When</th><th>What</th></tr>
+<tr><td>Month 1</td><td>Land and checks: title, zoning, flood level 2 to 3 m above the wadi, two soil test holes 6 m deep</td></tr>
+<tr><td>Month 2</td><td>Drawings by a local engineering office, and building permit</td></tr>
+<tr><td>Months 3 to 5</td><td>Digging, concrete or earth-block shell, waterproofing, earth cover</td></tr>
+<tr><td>Months 6 to 8</td><td>Water tank, septic, solar, fresh-air unit, inside finishes, courtyard trees (sidr, fig, pomegranate)</td></tr></table></section>
+
+<section id="check"><h2>8. Things to check before buying land</h2><ul class="tick"><li>☐ Who may buy or lease land there? Rules for non-Saudis around the two Holy cities are strict.</li><li>☐ Farm land usually cannot be split into separate house deeds, so the village holds the land as one and families get a long lease (as in our Holistic Living Plan).</li><li>☐ 20 or 50 homes need municipal, Civil Defence and water-ministry approval.</li><li>☐ 250 families count as a planned township with roads, fire hydrants and rubbish collection.</li><li>☐ Islamic forms first: the village's own organisation or waqf holds the land; families get an ijarah lease and an istisna' build contract, with a fixed price and no interest. Local permits are used because the build needs them.</li></ul></section>
+
+<section id="links"><h2>9. Health and learning</h2><ul><li>Health: see the <a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">MSA Health app</a>.</li><li>Learning: see the <a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">MSA app</a>.</li></ul></section>
+
+<section id="source"><h2>10. Source</h2><p class="note">From the owner's Gemini discussion, 3 Dec 2026. AI answers can be wrong: every fact and price is checked locally before use.</p><p>Next: <a href="design-and-build.html">Hejaz Design and Build</a>.</p><p class="note">All sizes and money here are <b>rough planning ranges</b>. A <b>qualified designer</b> and local engineer check them before anything is built.</p></section>
+<p class="note" style="text-align:center">SSEVM · Locations · <a href="../../index.html">Back to the SSEVM home page</a></p>
+</main>
+</div>
+<footer>SSEVM · github.com/SSEVM/SSEVM</footer>
+<script>(function(){var m=document.getElementById('map');if(m&&window.matchMedia('(max-width:800px)').matches){m.removeAttribute('open')}
+document.querySelectorAll('[data-all]').forEach(function(b){b.onclick=function(){var o=b.getAttribute('data-all')==='open';document.querySelectorAll('#map details.f').forEach(function(d){d.open=o})}})})();</script>
+</body></html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hejaz Underground Village: Design and Build - v01 - J09 - 03.12.26 - 7.33 PM</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f3f5f3;--card:#fff;--ink:#22302a;--mute:#5d6b63;--acc:#1f5c4d;--soft:#e3eee9;--line:#d9e0dc}
+@media(prefers-color-scheme:dark){:root{--bg:#141b18;--card:#1c2521;--ink:#e6eee9;--mute:#9db0a6;--acc:#7cc9ad;--soft:#25332d;--line:#313f38}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{max-width:1100px;margin:0 auto;padding:28px 16px 8px}
+.top .name{font-size:1.5rem;font-weight:700;line-height:1.3;margin:0 0 4px;color:var(--acc)}
+.top p{margin:0;color:var(--mute)}
+.wrap{max-width:1100px;margin:0 auto;padding:12px 16px 40px;display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.map{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;font-size:.95rem}
+.map>summary{font-weight:700;font-size:1.05rem;color:var(--acc);cursor:pointer}
+.map .btns{margin:10px 0;color:var(--mute)}
+.map button{background:none;border:0;padding:0;color:var(--acc);font:inherit;cursor:pointer;text-decoration:underline}
+.map details{border-top:1px solid var(--line);padding:6px 0}
+.map summary{cursor:pointer;font-weight:600}
+.map ul{list-style:none;margin:6px 0 4px;padding-left:14px}
+.map li{margin:4px 0}
+.map a{color:var(--acc)}
+.map .here{font-weight:700;background:var(--soft);border-radius:6px;padding:1px 6px;display:inline-block}
+.map .soon{color:var(--mute)}
+.map .item{padding:6px 0;border-top:1px solid var(--line);font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 22px;min-width:0}
+.panel header{margin-bottom:8px}
+h1{font-size:1.6rem;line-height:1.25;margin:0 0 8px}
+h2{font-size:1.25rem;margin:0 0 10px;color:var(--acc)}
+h3{font-size:1.05rem;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:20px}
+li{margin-bottom:6px}
+a{color:var(--acc)}
+.sub,.note{color:var(--mute)}
+.sub{margin:0 0 6px}
+.note{font-size:.9rem}
+p.note{background:var(--soft);border-radius:10px;padding:10px 14px}
+.panel nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel nav a{background:var(--soft);text-decoration:none;padding:6px 12px;border-radius:99px;font-size:.9rem}
+.panel section{border-top:1px solid var(--line);padding:20px 0 4px;margin-top:20px}
+.panel section.key{border:2px solid var(--acc);border-radius:12px;padding:18px 16px}
+.panel details{border-top:1px solid var(--line);padding:10px 0}
+.panel summary{cursor:pointer;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:8px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.tag{display:inline-block;background:var(--soft);color:var(--acc);border-radius:6px;padding:1px 8px;font-size:.8rem;margin-left:6px}
+.q{margin-bottom:14px}
+footer{color:var(--mute);font-size:.85rem;text-align:center;padding:8px 16px 40px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}.map{position:static;max-height:none}}
+figure{margin:14px 0}figcaption{color:var(--mute);font-size:.9rem;margin-top:6px}.plan{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:12px 0}.plan div{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:.88rem}.plan .c{background:var(--card);border:2px dashed var(--acc);grid-column:span 2}.plan .w2{grid-column:span 2}.plan .w3{grid-column:span 3}.plan .w6{grid-column:span 6}.plan .lab{grid-column:span 6;font-weight:700;color:var(--acc);background:none;border:0;padding:4px 0 0}@media(max-width:560px){.plan{grid-template-columns:1fr}.plan div,.plan .c,.plan .w2,.plan .w3,.plan .w6,.plan .lab{grid-column:auto}}.tick{list-style:none;padding-left:0}</style></head><body>
+<div class="top"><div class="name">SSEVM · Self-Sustainable Eco-Village Model</div>
+<div class="wrap">
+<details id="map" class="map" open><summary>The Map</summary>
+<div class="btns"><button type="button" data-all="open">open all</button> | <button type="button" data-all="close">close all</button></div>
+<details class="f"><summary>1. Plan</summary><ul><li><a href="../../plan/concept-plan.html">1.1 Village Concept Plan</a></li><li><a href="../../plan/holistic-living-plan.html">1.2 Holistic Living Plan</a></li><li><a href="../../plan/nutrition-chart.html">1.3 Family Nutrition Chart</a></li></ul></details>
+<div class="item soon">2. Village (homes, masjid, madrasah, clinic, hall, food, governance, money) (coming soon)</div>
+<details class="f"><summary>3. Off-grid living</summary><ul><li><a href="../../offgrid/farming.html">3.1 Farming</a></li><li><a href="../../offgrid/building.html">3.2 Building</a></li><li><a href="../../offgrid/drinking-water.html">3.3 Drinking Water</a></li><li><a href="../../offgrid/natural-pest-control.html">3.4 Natural Pest Control</a></li></ul></details>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">4. Health</a></div>
+<div class="item"><a href="https://madrasatul-muslimeen.github.io/app/" target="_blank" rel="noopener">5. Education</a></div>
+<details class="f" open><summary>6. Locations</summary><ul><li><a href="underground-village-plan.html">6.1 Hejaz Underground Village Plan</a></li><li><span class="here" aria-current="page">6.2 Hejaz Design and Build</span></li></ul></details>
+</details>
+<main class="panel">
+<header>
+<h1>Hejaz Underground Village: Design and Build</h1>
+<p class="sub">Locations · J09 · version 01 · 03.12.26 - 7.33 PM</p>
+<p class="sub">Bismillah. A planning page only: no money is spent and nothing is bought.</p>
+<p class="note">All sizes and money here are <b>rough planning ranges</b>. A <b>qualified designer</b> and local engineer check them before anything is built.</p>
+</header>
+<section id="cross"><h2>1. The home in cross-section</h2><figure><img src="images/cross-section.webp" alt="Cross-section of a home dug about 2 m down with earth on the roof and a sunken courtyard" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption>Home dug about 2 m down, earth on the roof, sunken courtyard in the middle. AI picture, an idea only</figcaption></figure><p>Layers from bottom to top:</p><table><tr><th>Layer</th><th>What</th><th>Thickness</th></tr>
+<tr><td>Crushed stone base</td><td>Under everything</td><td>200 mm</td></tr>
+<tr><td>Floor waterproofing</td><td>Two layers of bitumen on blinding concrete</td><td>75 mm blinding concrete</td></tr>
+<tr><td>Floor slab</td><td>Reinforced concrete (sulfate-resistant cement)</td><td>250 mm</td></tr>
+<tr><td>Walls</td><td>Reinforced concrete (or precast arches)</td><td>300 mm</td></tr>
+<tr><td>Roof slab</td><td>Reinforced concrete (or precast arch), made to carry about 1,800 kg per m² of wet soil</td><td>250 mm (or 180 mm precast arch)</td></tr>
+<tr><td>Roof waterproofing</td><td>Two layers of bitumen</td><td>2 × 4 mm</td></tr>
+<tr><td>Root barrier and insulation</td><td>Root barrier plus insulation board</td><td>1.5 mm + 50 mm</td></tr>
+<tr><td>Drainage layer</td><td>Gravel in filter cloth, sloping 2% to drains</td><td>100 mm</td></tr>
+<tr><td>Desert earth</td><td>On top, sloping 1 in 3 at the sides</td><td>800 to 1,000 mm</td></tr></table></section>
+
+<section id="villa"><h2>2. The courtyard home from above</h2><figure><img src="images/courtyard-villa.webp" alt="One earth-sheltered courtyard home seen from above with a solar shade roof" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption>One earth-sheltered courtyard home from above. AI picture, an idea only</figcaption></figure><ul><li>180 m² of rooms around a 60 m² open courtyard sunk 2 m.</li><li>An earth mound 1.2 m above ground makes a 3.2 m sheltered well.</li><li>Cool night air settles in it.</li><li>A solar shade roof (10 to 12 kW) sits at the rim.</li><li>A flood ditch runs on the uphill side.</li></ul></section>
+
+<section id="plan"><h2>3. Floor plan</h2><p>The home is 18 m x 18 m. Rooms are drawn as boxes: north at the top. This is an idea sketch, not to scale.</p><div class="plan"><div class="lab">North</div><div class="w2">Entry ramp, 1 in 12, from ground down to -2.0 m</div><div class="w2">Majlis / living room<br>7.5 x 4.5 m</div><div class="w2">Main bedroom 4.5 x 4.5 m, own bathroom</div><div class="lab">Middle</div><div class="w2">Fresh-air unit and cool pantry<br>3.5 x 3.0 m</div><div class="c">Open courtyard 7.5 x 8.0 m (tree + storm drain), with a shaded walkway (riwaq) 1.8 m wide around it</div><div class="w2">Bedroom 2<br>3.8 x 4.0 m</div><div class="lab">South</div><div class="w2">Kitchen and dining<br>4.5 x 4.5 m</div><div class="w2">Family bathroom and laundry<br>3.5 x 3.5 m</div><div class="w2">Bedroom 3 3.8 x 4.0 m, shared bathroom</div></div><p>Bedrooms have windows only onto the courtyard: no sand, quiet, and about 70% less summer heat.</p></section>
+
+<section id="inside"><h2>4. Inside</h2><figure><img src="images/interior.webp" alt="Living room with a curved ceiling opening onto the courtyard" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption>Living room with a curved ceiling, opening onto the courtyard. AI picture, an idea only</figcaption></figure><ul><li>Curved ceiling vaults.</li><li>Breathable lime plaster.</li><li>Double-glazed doors onto the riwaq.</li><li>Fresh-air vents.</li><li>The pantry stays about 20 to 22 °C all year.</li></ul></section>
+
+<section id="v20"><h2>5. A 20-home village</h2><figure><img src="images/masterplan-20-homes.webp" alt="Twenty homes in four groups of five around shared green courtyards with a flood ditch around them" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption>20 homes in 4 groups of 5 around shared green courtyards, with a flood ditch around them. AI picture, an idea only</figcaption></figure><ul><li>4 groups of 5 homes, each group around a shared sunken green courtyard (saves about 30% of wall concrete).</li><li>Each group at least 2.5 m above the nearest wadi.</li><li>A 1.2 m deep ditch and bank around the whole site.</li><li>A storm drain in every courtyard, leading to a pond for watering.</li><li>On the north side, a shared strip with solar (about 180 kW + batteries), a 400 m³ underground water tank and a reed-bed greywater filter for the trees.</li></ul></section>
+
+<section id="v50"><h2>6. Growing to 50 families</h2><p>About 3.5 to 5 hectares.</p><ul><li>10 groups of 5 homes (110 to 130 m², 2 to 3 bedrooms) around shared courtyards with date palms, sidr and fig.</li><li>Village centre half-sunk: masjid and hall 250 m², madrasah and learning room 200 m², cold store 120 m² dug 3.5 m deep (about 18 to 20 °C).</li><li>Cars park outside under solar roofs; paths inside are car-free.</li><li>1.5 to 2.5 hectares of orchard watered with cleaned greywater.</li><li>Village solar 400 to 450 kW with batteries.</li><li>Water tank 1,000 m³, or a well with a small solar desalination unit.</li><li>Flood channel 1.5 m deep around the village.</li><li>A casting yard on site makes 2 home shells a week.</li></ul></section>
+
+<section id="ways"><h2>7. Three ways to build the shell</h2><table><tr><th>Way</th><th>How</th><th>Good for</th></tr>
+<tr><td>Precast concrete arches</td><td>Like road culverts, craned in. Half the steel of flat roofs. One shell every 2 to 3 days.</td><td>Speed and a strong, tested shape</td></tr>
+<tr><td>Earthbag / SuperAdobe domes</td><td>Bags of local soil with 5 to 8% cement.</td><td>Cheapest materials; farm-stay licence</td></tr>
+<tr><td>Pressed earth blocks with Nubian vaults</td><td>On-site block presses. About 45% less wall and roof material than poured concrete.</td><td>The way to the A$30,000 starter home</td></tr></table></section>
+
+<section id="back"><h2>8. More pages</h2><ul><li><a href="underground-village-plan.html">Hejaz Underground Village Plan</a> (ideas, places, costs, steps)</li><li><a href="../../offgrid/building.html">3.2 Building</a></li></ul></section>
+
+<section id="source"><h2>9. Source</h2><p class="note">From the owner's Gemini discussion, 3 Dec 2026. AI answers can be wrong: every fact and price is checked locally before use.</p><p class="note">All sizes and money here are <b>rough planning ranges</b>. A <b>qualified designer</b> and local engineer check them before anything is built.</p></section>
+<p class="note" style="text-align:center">SSEVM · Locations · <a href="../../index.html">Back to the SSEVM home page</a></p>
+</main>
+</div>
+<footer>SSEVM · github.com/SSEVM/SSEVM</footer>
+<script>(function(){var m=document.getElementById('map');if(m&&window.matchMedia('(max-width:800px)').matches){m.removeAttribute('open')}
+document.querySelectorAll('[data-all]').forEach(function(b){b.onclick=function(){var o=b.getAttribute('data-all')==='open';document.querySelectorAll('#map details.f').forEach(function(d){d.open=o})}})})();</script>
+</body></html>
