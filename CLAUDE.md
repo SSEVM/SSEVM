@@ -8,6 +8,22 @@ You are the Builder. The SSEVM Architect gives you one task at a time in an issu
 comment with "@claude". Build it on a new branch and open a pull request. Never merge,
 never push to `main`. The Architect reviews and merges.
 
+## Lean session start (the owner, 19 Dec 2026): binding on every session
+
+The owner is on a Pro plan and wants the least possible use of its usage limit; a long session
+re-sends its whole history with every step. So every session, Architect or Builder:
+
+- **Starts fresh for each job** rather than carrying on a very long session.
+- **Reads only two things first:** this file and `HANDOVER.md`. Anything else only when the job
+  needs it.
+- **Finds things by search before opening them** (`grep -n`, then only the lines needed); never
+  reads a whole large file.
+- **Uses no subagents and no full check runs** unless the job needs them. ABR (the owner's review
+  channel) reviews every PR before merge.
+- **Uses `/compact` or `/clear` between jobs.**
+- **The Architect updates `HANDOVER.md` at the end of every job and before stopping:** what is
+  live, what is next, open PRs, what waits on the owner, in under about 150 lines.
+
 ## Rules (from the owner)
 
 1. **Privacy, always first.** One private word must never appear in this repository: no
