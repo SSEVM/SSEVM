@@ -40,6 +40,11 @@ re-sends its whole history with every step. So every session, Architect or Build
 7. Figures for energy, water, land and buildings are rough planning ranges and must say so;
    a qualified designer checks them before anything is built.
 8. Never spend money or credits.
+9. **Version History, not the PMS (the owner, 25 Dec 2026).** Release notes never go to the PMS.
+   Every merged change that a reader can see adds, in the same PR, one entry at the TOP of
+   `version-history.html` (opened from "🆕 Version History" at the top of The Map on the Home page),
+   titled **"What's NEW in v01.NN"** (the next number up), with the Sydney date, the job number and one to
+   three plain-English lines saying what changed and where to find it on The Map.
 
 ## Layout
 
