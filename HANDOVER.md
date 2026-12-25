@@ -23,6 +23,13 @@ you stop.
 - Design choices on workbook v01.11: titles of pictures 2 to 4, the Reset text, downloads in the
   Claude viewer.
 
+## Version History
+
+Live since J11 (25 Dec 2026): `version-history.html`, newest v01.09. Every release adds the next
+"What's NEW in v01.NN" entry at its top (CLAUDE.md rule 9). Nothing goes to the PMS.
+These site numbers (v01.01 onward, one per reader-visible job) are a separate series from the
+Hejaz workbook's own file versions (v01.10, v01.11): do not mix the two.
+
 ## Next job
 
 None open. Take the next job the Owner gives, or the Owner's answer to J09 or J02.
