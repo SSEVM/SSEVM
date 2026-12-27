@@ -45,6 +45,11 @@ re-sends its whole history with every step. So every session, Architect or Build
    `version-history.html` (opened from "🆕 Version History" at the top of The Map on the Home page),
    titled **"What's NEW in v01.NN"** (the next number up), with the Sydney date, the job number and one to
    three plain-English lines saying what changed and where to find it on The Map.
+10. **Lean PMS reads and writes (the owner, 27 Dec 2026: "so, each new session knows it and act
+   accordingly").** At the start, never read the whole PMS (no project page, no `meta/global`, no
+   whole `jobs` collection): read only your own open jobs, one job each. To report on a job, read only
+   that job and change only its one-line status (`act`), pinned with `if_version`; never rewrite the
+   whole job, and keep every list field a list, never plain text.
 
 ## Layout
 
